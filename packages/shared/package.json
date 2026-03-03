@@ -1,0 +1,33 @@
+{
+  "name": "@kintone-plugin/shared",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./util": "./src/util/index.ts",
+    "./widgets": "./src/widgets/index.ts",
+    "./types": "./src/types/index.ts"
+  },
+  "dependencies": {
+    "@kintone/rest-api-client": "^5.5.1",
+    "@emotion/react": "^11.13.3",
+    "@emotion/styled": "^11.13.0",
+    "@mui/material": "^5.16.7",
+    "@mui/icons-material": "^5.16.7",
+    "@rjsf/core": "^5.20.0",
+    "@rjsf/mui": "^5.22.4",
+    "@rjsf/utils": "^5.20.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@kintone/dts-gen": "^8.0.12",
+    "@types/react": "^18.2.23",
+    "@types/react-dom": "^18.2.8",
+    "typescript": "^5.2.2"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

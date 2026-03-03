@@ -1,0 +1,55 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "レコードコピープラグイン設定",
+  "type": "object",
+  "required": ["settings"],
+  "properties": {
+    "commonSetting": {
+      "type": "object",
+      "title": "共通設定",
+      "properties": {
+        "buttonLabel": {
+          "type": "string",
+          "title": "ボタンラベル",
+          "default": "レコードをコピー"
+        }
+      }
+    },
+    "settings": {
+      "type": "array",
+      "title": "コピー設定",
+      "items": {
+        "type": "object",
+        "required": ["name", "targetAppId"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "設定名"
+          },
+          "targetAppId": {
+            "type": "string",
+            "title": "コピー先アプリ"
+          },
+          "fieldMappings": {
+            "type": "array",
+            "title": "フィールドマッピング",
+            "items": {
+              "type": "object",
+              "properties": {
+                "sourceField": {
+                  "type": "string",
+                  "title": "コピー元フィールド"
+                },
+                "targetField": {
+                  "type": "string",
+                  "title": "コピー先フィールド"
+                }
+              },
+              "required": ["sourceField", "targetField"]
+            }
+          }
+        }
+      }
+    }
+  }
+}

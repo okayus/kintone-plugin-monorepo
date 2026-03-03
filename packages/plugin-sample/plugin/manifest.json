@@ -1,0 +1,24 @@
+{
+  "manifest_version": 1,
+  "version": "1.0.0",
+  "type": "APP",
+  "name": {
+    "en": "Record Copy Plugin",
+    "ja": "レコードコピープラグイン"
+  },
+  "description": {
+    "en": "Copy records from one app to another",
+    "ja": "レコードを別アプリにコピーします"
+  },
+  "icon": "image/icon.png",
+  "desktop": {
+    "js": ["js/desktop.js"],
+    "css": ["css/desktop.css"]
+  },
+  "config": {
+    "html": "html/config.html",
+    "js": ["js/config.js"],
+    "css": ["css/config.css"],
+    "required_params": ["config"]
+  }
+}

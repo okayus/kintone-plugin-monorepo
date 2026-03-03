@@ -1,0 +1,36 @@
+{
+  "name": "kintone-plugin-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "pnpm": {
+    "overrides": {
+      "eslint": "^8.57.0"
+    }
+  },
+  "scripts": {
+    "build": "pnpm -r build",
+    "build:shared": "pnpm --filter @kintone-plugin/shared build",
+    "build:vite-config": "pnpm --filter @kintone-plugin/vite-config build",
+    "build:plugin-template": "pnpm --filter @kintone-plugin/plugin-template build",
+    "build:plugin-sample": "pnpm --filter @kintone-plugin/plugin-sample build",
+    "dev:plugin-template": "pnpm --filter @kintone-plugin/plugin-template start",
+    "dev:plugin-sample": "pnpm --filter @kintone-plugin/plugin-sample start",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test"
+  },
+  "devDependencies": {
+    "@cybozu/eslint-config": "^23.0.0",
+    "@types/node": "^22.9.0",
+    "@types/react": "^18.2.23",
+    "@types/react-dom": "^18.2.8",
+    "eslint": "^8.57.0",
+    "prettier": "^3.0.3",
+    "typescript": "^5.2.2"
+  },
+  "engines": {
+    "node": ">=18",
+    "pnpm": ">=8"
+  },
+  "packageManager": "pnpm@9.15.0"
+}
