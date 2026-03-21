@@ -1,0 +1,30 @@
+{
+  "name": "@kintone-plugin/eslint-plugin-domain",
+  "version": "1.0.0",
+  "description": "ESLint custom rules for domain-driven design",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "eslint",
+    "eslintplugin",
+    "domain-driven-design"
+  ],
+  "peerDependencies": {
+    "eslint": ">=8.0.0",
+    "@typescript-eslint/utils": ">=6.0.0"
+  },
+  "devDependencies": {
+    "@typescript-eslint/utils": "^6.21.0",
+    "@typescript-eslint/rule-tester": "^6.21.0",
+    "eslint": "^8.57.0",
+    "typescript": "^5.2.2",
+    "vitest": "^1.6.0"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  }
+}

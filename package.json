@@ -4,9 +4,7 @@
   "private": true,
   "type": "module",
   "pnpm": {
-    "overrides": {
-      "eslint": "^8.57.0"
-    }
+    "overrides": {}
   },
   "scripts": {
     "build": "pnpm -r build",
@@ -20,13 +18,20 @@
     "test": "pnpm -r test"
   },
   "devDependencies": {
-    "@cybozu/eslint-config": "^23.0.0",
+    "@eslint/js": "^10.0.1",
+    "@kintone-plugin/eslint-plugin-domain": "workspace:*",
     "@types/node": "^22.9.0",
     "@types/react": "^18.2.23",
     "@types/react-dom": "^18.2.8",
-    "eslint": "^8.57.0",
+    "eslint": "^9.0.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-import": "^2.29.1",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "globals": "^17.4.0",
     "prettier": "^3.0.3",
-    "typescript": "^5.2.2"
+    "typescript": "^5.2.2",
+    "typescript-eslint": "^8.57.1"
   },
   "engines": {
     "node": ">=18",
